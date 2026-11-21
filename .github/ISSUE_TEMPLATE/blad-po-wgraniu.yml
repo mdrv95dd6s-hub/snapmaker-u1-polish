@@ -1,0 +1,21 @@
+name: Problem po wgraniu firmware'u
+description: Drukarka zachowuje się inaczej, nie startuje, błąd ekranu
+labels: ["blad"]
+body:
+  - type: markdown
+    attributes:
+      value: "Najpierw sprawdź, czy problem występuje też na **oficjalnym** firmware'ze Snapmakera. Jeśli tak — zgłoś go do Snapmakera, nie tu."
+  - type: textarea
+    id: opis
+    attributes:
+      label: Co się dzieje i co robiłeś
+    validations: { required: true }
+  - type: input
+    id: wersja
+    attributes:
+      label: Poprzednia wersja firmware i plik, który wgrałeś (zbudowany skryptem)
+    validations: { required: true }
+  - type: textarea
+    id: wrocenie
+    attributes:
+      label: Czy powrót do oficjalnego firmware'u pomógł?

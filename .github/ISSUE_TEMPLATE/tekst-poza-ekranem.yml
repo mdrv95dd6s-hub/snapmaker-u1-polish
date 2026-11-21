@@ -1,0 +1,29 @@
+name: Napis wychodzi poza ekran / jest obcięty
+description: Tekst nie mieści się, jest ucięty albo zachodzi na inne elementy
+labels: ["tekst-nie-miesci-sie"]
+body:
+  - type: textarea
+    id: gdzie
+    attributes:
+      label: Gdzie to widać
+      description: Menu / ekran / ścieżka (np. Ustawienia > Kalibracja), który napis.
+    validations: { required: true }
+  - type: textarea
+    id: zdjecie
+    attributes:
+      label: Zdjęcie ekranu
+      description: Przeciągnij tu zdjęcie. Bardzo pomaga.
+  - type: input
+    id: klucz
+    attributes:
+      label: Klucz w pliku JSON (jeśli znasz)
+  - type: textarea
+    id: propozycja
+    attributes:
+      label: Proponowany krótszy tekst
+  - type: input
+    id: wersja
+    attributes:
+      label: Wersja firmware i sposób wgrania
+      placeholder: "2.1.2.159, zbudowany skryptem z repo"
+    validations: { required: true }

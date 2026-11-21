@@ -1,0 +1,17 @@
+name: Błędne lub niezręczne tłumaczenie
+description: Zła terminologia, literówka, niejasny napis
+labels: ["tlumaczenie"]
+body:
+  - type: textarea
+    id: napis
+    attributes:
+      label: Obecny napis i gdzie go widać
+    validations: { required: true }
+  - type: textarea
+    id: propozycja
+    attributes:
+      label: Proponowane tłumaczenie
+  - type: input
+    id: klucz
+    attributes:
+      label: Klucz w pliku JSON (jeśli znasz)
